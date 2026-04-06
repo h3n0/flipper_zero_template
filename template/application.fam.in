@@ -1,0 +1,12 @@
+App(
+    appid="__APP_ID__",
+    name="__APP_NAME__",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="__APP_ENTRY_POINT__",
+    stack_size=2 * 1024,
+    requires=["gui"],
+    fap_category="Tools",
+    fap_description="Generated Flipper Zero starter app",
+    fap_author="GitHub Copilot",
+    fap_version="0.1",
+)

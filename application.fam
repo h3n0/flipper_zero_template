@@ -1,0 +1,12 @@
+App(
+    appid="flipper_template",
+    name="Flipper Template",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flipper_template_app",
+    stack_size=2 * 1024,
+    requires=["gui"],
+    fap_category="Tools",
+    fap_description="Minimal Flipper Zero starter template",
+    fap_author="GitHub Copilot",
+    fap_version="0.1",
+)

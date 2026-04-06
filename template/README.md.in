@@ -1,0 +1,30 @@
+# __APP_NAME__
+
+Minimal Flipper Zero external app generated from the local template.
+
+## Build
+
+If this project was created with bootstrap enabled, use the local uFBT install:
+
+```bash
+./.venv/bin/ufbt update
+./.venv/bin/ufbt
+```
+
+Upload and launch with a Flipper connected over USB:
+
+```bash
+./.venv/bin/ufbt launch
+```
+
+## Files
+
+- `application.fam` defines the external app metadata.
+- `__APP_ID__.c` is the starter source file.
+- `.venv/` is local to this project, so each generated app can pin its own tooling.
+
+## Next steps
+
+1. Replace the starter draw loop with your real app UI.
+2. Add any modules you need under the same project root.
+3. Regenerate IDE support later with `./.venv/bin/ufbt vscode_dist` if you want it.
